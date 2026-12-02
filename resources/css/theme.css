@@ -1,0 +1,10 @@
+@theme {
+  --color-midnight: #0B1220;
+  --color-royal: #14233B;
+  --color-gold: #C5A15B;
+  --color-champagne: #E5CC91;
+  --color-ivory: #F7F3EA;
+  --color-beige: #B9B2A5;
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Inter", sans-serif;
+}

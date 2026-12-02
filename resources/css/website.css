@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+@source "../../app/Views/website";
+@source "../js/website";
+
+body {
+  font-family: var(--font-body);
+}

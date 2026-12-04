@@ -2,9 +2,9 @@
 
 | # | Section | Prompt | Status |
 |---|---|---|---|
-| 1 | Announcement | 3 | Not started |
-| 2 | Navigation | 4 | Not started |
-| 3 | Hero | 5 | Not started |
+| 1 | Announcement | 3 | Built |
+| 2 | Navigation | 4 | Built |
+| 3 | Hero | 5 | Built |
 | 4 | Trust | 6 | Not started |
 | 5 | About | 7 | Not started |
 | 6 | Services | 8 | Not started |

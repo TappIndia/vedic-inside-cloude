@@ -5,7 +5,7 @@
 | 1 | Announcement | 3 | Built |
 | 2 | Navigation | 4 | Built |
 | 3 | Hero | 5 | Built |
-| 4 | Trust | 6 | Not started |
+| 4 | Trust | 6 | Built |
 | 5 | About | 7 | Not started |
 | 6 | Services | 8 | Not started |
 | 7 | Pricing | 9 | Not started |

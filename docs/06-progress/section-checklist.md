@@ -9,7 +9,7 @@
 | 5 | About | 7 | Built |
 | 6 | Services | 8 | Built |
 | 7 | Pricing | 9 | Built |
-| 8 | Why Choose Us | 10 | Not started |
+| 8 | Why Choose Us | 10 | Built |
 | 9 | How It Works | 11 | Not started |
 | 10 | Testimonials | 12 | Not started |
 | 11 | FAQ | 13 | Not started |

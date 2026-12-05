@@ -8,7 +8,7 @@
 | 4 | Trust | 6 | Built |
 | 5 | About | 7 | Built |
 | 6 | Services | 8 | Built |
-| 7 | Pricing | 9 | Not started |
+| 7 | Pricing | 9 | Built |
 | 8 | Why Choose Us | 10 | Not started |
 | 9 | How It Works | 11 | Not started |
 | 10 | Testimonials | 12 | Not started |

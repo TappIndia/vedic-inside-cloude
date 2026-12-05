@@ -10,8 +10,8 @@
 | 6 | Services | 8 | Built |
 | 7 | Pricing | 9 | Built |
 | 8 | Why Choose Us | 10 | Built |
-| 9 | How It Works | 11 | Not started |
-| 10 | Testimonials | 12 | Not started |
+| 9 | How It Works | 11 | Built |
+| 10 | Testimonials | 12 | Built |
 | 11 | FAQ | 13 | Not started |
 | 12 | Final CTA | 14 | Not started |
 | 13 | Footer | 15 | Not started |

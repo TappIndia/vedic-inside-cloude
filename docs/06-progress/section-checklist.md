@@ -7,7 +7,7 @@
 | 3 | Hero | 5 | Built |
 | 4 | Trust | 6 | Built |
 | 5 | About | 7 | Built |
-| 6 | Services | 8 | Not started |
+| 6 | Services | 8 | Built |
 | 7 | Pricing | 9 | Not started |
 | 8 | Why Choose Us | 10 | Not started |
 | 9 | How It Works | 11 | Not started |
